@@ -1890,7 +1890,7 @@
     "id": "d74c",
     "publish_at": "2026-11-29T07:00:00.000Z",
     "approved": true,
-    "status": "draft",
+    "status": "published",
     "caption": "A conversation plan, not a data dump. 🗒️\n\nA good Pre-Meet brief is a conversation plan, not a data dump: Ask this. Verify that. Do not repeat that. Do not say that.\n\nSwipe for examples across lending, insurance, collections and wealth. Save this. 🔖\n\nIllustrative content. Product screens are synthetic recreations.\n\n#PreMeetIntelligence #FieldSales #CustomerExperience #BFSI #AIinBanking #FinTechIndia #ConversationalAI #DarwixAI",
     "images": [
       "posts/b4/d74c-01.jpg",
@@ -1900,8 +1900,8 @@
       "posts/b4/d74c-05.jpg",
       "posts/b4/d74c-06.jpg"
     ],
-    "media_id": null,
-    "published_at": null,
+    "media_id": "17955328767300493",
+    "published_at": "2026-11-29T07:01:14.177Z",
     "meta": {
       "pillar": "Pre-Meet Intelligence",
       "topic": "Ask This. Verify That. Don't Repeat That. Don't Say That.",
