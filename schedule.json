@@ -1940,7 +1940,7 @@
     "id": "d75c",
     "publish_at": "2026-11-30T07:00:00.000Z",
     "approved": true,
-    "status": "draft",
+    "status": "published",
     "caption": "₹8.2 crore exposure. 214 accounts. One account. One page. 🔬\n\n₹8.2 crore exposure. 214 accounts. One account. One page.\n\nAn illustrative drill-down in Retail Asset Evidence Intelligence: pool finding, accounts, HL-241872 (tape ₹72L vs latest ₹61L), report page 17, and the review status.\n\nSynthetic data. Save this. 🔖\n\nIllustrative content. Product screens are synthetic recreations.\n\n#RetailAssetEvidence #ARC #AssetReconstruction #Diligence #BFSI #AIinBanking #FinTechIndia #ConversationalAI #DarwixAI",
     "images": [
       "posts/b4/d75c-01.jpg",
@@ -1951,8 +1951,8 @@
       "posts/b4/d75c-06.jpg",
       "posts/b4/d75c-07.jpg"
     ],
-    "media_id": null,
-    "published_at": null,
+    "media_id": "18350415043248532",
+    "published_at": "2026-11-30T07:01:31.968Z",
     "meta": {
       "pillar": "Retail Asset Evidence",
       "topic": "Drill Down From Pool to Page",
