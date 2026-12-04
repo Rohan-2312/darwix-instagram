@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:37:54.495Z",
+  "updated": "2026-12-04T20:30:28.639Z",
   "posts": [
     {
       "id": "real-time-pd-001",
@@ -337,7 +337,7 @@
     {
       "id": "d66r1",
       "media_id": "18120920573120181",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "reach": null,
       "saved": null,
@@ -355,7 +355,7 @@
     {
       "id": "d67r1",
       "media_id": "18099030731142883",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "reach": null,
       "saved": null,
@@ -481,7 +481,7 @@
     {
       "id": "d71r2",
       "media_id": "18122453161771064",
-      "like_count": 1,
+      "like_count": 2,
       "comments_count": 0,
       "reach": null,
       "saved": null,
@@ -499,7 +499,7 @@
     {
       "id": "d72r2",
       "media_id": "18135234197496138",
-      "like_count": 1,
+      "like_count": 2,
       "comments_count": 0,
       "reach": null,
       "saved": null,
